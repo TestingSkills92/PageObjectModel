@@ -15,6 +15,7 @@ public class createAccount extends Baseclass {
     public void createAccount(){
         launchUrl("https://www.facebook.com/r.php?entry_point=login");
         createAccount.enterFirstName();
+        createAccount.enterdayofBirth(4, "Aug", "1992");
 
 
 

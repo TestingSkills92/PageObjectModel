@@ -7,6 +7,8 @@ import org.openqa.selenium.WebDriver;
 
 public class facebook extends Baseclass {
     Sign_in sign;
+    String text;
+    String fbtt;
     public facebook(WebDriver driver) {
         super(driver);
         sign = new Sign_in(driver);
@@ -16,6 +18,10 @@ public class facebook extends Baseclass {
 
     public void createAccount(){
         launchUrl("https://www.facebook.com/");
+        text= sign.getEmailText("aria-label"); // getAttribute
+        System.out.println(text);
+        fbtt= sign.getfbText();
+        System.out.println(fbtt);
         sign.enterEmail();
         sign.enterPassword();
 
